@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PayDemo — Online Payment Demo</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="demo-banner">DEMO MODE <span>No real money is transferred</span></div>
+  <header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">P</span> PayDemo</a><nav><a href="login.html">Login</a><a class="button button-small" href="register.html">Create account</a></nav></header>
+  <main class="hero">
+    <div class="hero-copy">
+      <span class="eyebrow">A safe payment-flow learning project</span>
+      <h1>Payments made simple.<br><span>Learning made real.</span></h1>
+      <p>Explore a complete digital payment experience—from choosing a product to viewing a transaction receipt. This is a simulation: no real payment gateway or money is involved.</p>
+      <div class="hero-actions"><a class="button" href="register.html">Get started <span aria-hidden="true">→</span></a><a class="button button-quiet" href="login.html">I already have an account</a></div>
+      <div class="trust-note"><span class="status-dot"></span> Safe to explore · Demo transactions only</div>
+    </div>
+    <section class="preview-card" aria-label="Demo receipt preview">
+      <div class="preview-top"><span class="icon-tile">↗</span><span class="pill pill-success">DEMO SUCCESS</span></div>
+      <p class="muted small">PAYMENT RECEIPT</p><h2>₹499.00</h2><p class="muted">Everyday Essentials Pack</p>
+      <div class="receipt-line"><span>Payment method</span><strong>UPI · demo@success</strong></div>
+      <div class="receipt-line"><span>Transaction ID</span><strong>TXN20261125A1B2C3</strong></div>
+      <div class="receipt-line"><span>Amount charged</span><strong>₹0.00</strong></div>
+      <div class="demo-stamp">SIMULATED TRANSACTION</div>
+    </section>
+  </main>
+  <section class="feature-strip"><div><span class="feature-icon">01</span><strong>Pick a product</strong><small>Explore six demo items</small></div><div><span class="feature-icon">02</span><strong>Choose a method</strong><small>UPI, card, or wallet</small></div><div><span class="feature-icon">03</span><strong>See what happens</strong><small>Success, failure, receipt</small></div></section>
+  <footer class="site-footer">Built for learning. No real money is transferred.</footer>
+  <script src="js/config.js"></script><script src="js/api.js"></script><script src="js/auth.js"></script>
+</body>
+</html>

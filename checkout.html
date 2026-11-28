@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Checkout — PayDemo</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+  <div class="demo-banner">DEMO MODE <span>No real money is transferred</span></div>
+  <header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">P</span> PayDemo</a><nav><a href="products.html">← Back to store</a></nav></header>
+  <main class="page-shell checkout-shell"><div class="page-heading"><div><span class="eyebrow">SECURE DEMO CHECKOUT</span><h1>Review and pay</h1><p class="muted">Your payment details are used only for this simulation.</p></div></div>
+    <div class="checkout-grid"><section class="panel"><h2>Payment method</h2><div class="method-options" role="radiogroup" aria-label="Payment method">
+        <label class="method-option"><input type="radio" name="method" value="UPI" checked><span class="method-symbol">U</span><span><strong>UPI</strong><small>Pay using a demo UPI ID</small></span></label>
+        <label class="method-option"><input type="radio" name="method" value="CARD"><span class="method-symbol">▣</span><span><strong>Card</strong><small>Visa-style demo card details</small></span></label>
+        <label class="method-option"><input type="radio" name="method" value="WALLET"><span class="method-symbol">◈</span><span><strong>Wallet</strong><small>Paytm, PhonePe, or Amazon Pay</small></span></label>
+      </div>
+      <form id="payment-form" novalidate>
+        <div class="payment-fields" data-fields="UPI"><label>UPI ID<input name="upiId" autocomplete="off" placeholder="name@bank" inputmode="email"><small>Demo success: any ID ending in @success · Demo failure: @fail</small></label></div>
+        <div class="payment-fields" data-fields="CARD" hidden><div class="notice notice-info">Demo cards: <strong>4111 1111 1111 1111</strong> = success · <strong>4000 0000 0000 0002</strong> = failure</div><label>Card number<input name="cardNumber" inputmode="numeric" autocomplete="cc-number" maxlength="23" placeholder="1234 5678 9012 3456"></label><label>Name on card<input name="cardName" autocomplete="cc-name" placeholder="Name as printed on card"></label><div class="field-row"><label>Expiry<input name="expiry" autocomplete="cc-exp" placeholder="MM/YY" maxlength="5"></label><label>CVV<input name="cvv" inputmode="numeric" autocomplete="cc-csc" placeholder="123" maxlength="4"></label></div><small>Card fields are never saved. Only the last four digits are recorded for the demo receipt.</small></div>
+        <div class="payment-fields" data-fields="WALLET" hidden><label>Choose a wallet<select name="wallet"><option value="">Select a demo wallet</option><option>Paytm</option><option>PhonePe</option><option>Amazon Pay</option></select></label></div>
+        <div class="notice notice-warning">DEMO ONLY — never enter real payment credentials. All payment information is discarded after the simulation.</div>
+        <button class="button button-full" id="pay-button" type="submit">Continue to demo payment</button><div class="form-message" id="checkout-message" role="status" aria-live="polite"></div>
+      </form>
+    </section><aside class="panel order-panel"><h2>Order summary</h2><div id="order-item" class="order-item"><span class="loading-card">Loading item…</span></div><div class="receipt-line"><span>Subtotal</span><strong id="order-price">—</strong></div><div class="receipt-line"><span>Demo processing fee</span><strong>₹0.00</strong></div><div class="receipt-line total-line"><span>Total (demo)</span><strong id="order-total">—</strong></div><div class="notice notice-success">No money will be charged to you.</div></aside></div>
+  </main>
+  <script src="js/config.js"></script><script src="js/api.js"></script><script src="js/auth.js"></script><script src="js/checkout.js"></script>
+</body></html>

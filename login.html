@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Login — PayDemo</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+  <div class="demo-banner">DEMO MODE <span>No real money is transferred</span></div>
+  <header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">P</span> PayDemo</a><nav><a href="register.html">Create account</a></nav></header>
+  <main class="auth-layout"><section class="auth-aside"><span class="eyebrow">Welcome back</span><h1>Your demo payments, all in one place.</h1><p>Sign in to browse the demo store, try the simulated checkout, and revisit your transaction history.</p><div class="aside-note">🔒 Your credentials are handled by Amazon Cognito in AWS mode.</div></section>
+    <section class="form-card"><div class="form-heading"><span class="icon-tile">↗</span><h2>Sign in</h2><p class="muted">Continue your payment demo</p></div>
+      <div class="notice notice-info" data-config-notice hidden></div>
+      <form id="login-form"><label>Email address<input name="email" type="email" autocomplete="email" required placeholder="you@example.com"></label><label>Password<input name="password" type="password" autocomplete="current-password" required minlength="8" placeholder="Your password"></label><button class="button button-full" type="submit">Sign in</button></form>
+      <p class="form-foot">New to PayDemo? <a href="register.html">Create an account</a></p><div class="form-message" role="status" aria-live="polite"></div>
+    </section>
+  </main>
+  <script src="js/config.js"></script><script src="js/api.js"></script><script src="js/auth.js"></script>
+</body></html>

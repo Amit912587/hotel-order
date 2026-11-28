@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Create account — PayDemo</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+  <div class="demo-banner">DEMO MODE <span>No real money is transferred</span></div>
+  <header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">P</span> PayDemo</a><nav><a href="login.html">Sign in</a></nav></header>
+  <main class="auth-layout"><section class="auth-aside"><span class="eyebrow">Start exploring</span><h1>A complete payment journey, without the risk.</h1><p>Create a demo account to try UPI, card, and wallet flows in a safe, simulated environment.</p><div class="aside-note">✦ Demo payment methods never contact a bank or payment provider.</div></section>
+    <section class="form-card"><div class="form-heading"><span class="icon-tile">✦</span><h2>Create account</h2><p class="muted">It only takes a moment</p></div>
+      <div class="notice notice-info" data-config-notice hidden></div>
+      <form id="register-form"><label>Email address<input name="email" type="email" autocomplete="email" required placeholder="you@example.com"></label><label>Password<input name="password" type="password" autocomplete="new-password" required minlength="8" pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*[0-9]).{8,}" placeholder="At least 8 characters"><small>Use at least 8 characters, including an uppercase letter, lowercase letter, and number.</small></label><button class="button button-full" type="submit">Create account</button></form>
+      <form id="verify-form" hidden><label>Email verification code<input name="code" inputmode="numeric" autocomplete="one-time-code" required placeholder="Enter the code from your email"></label><button class="button button-full" type="submit">Verify email</button></form>
+      <p class="form-foot">Already registered? <a href="login.html">Sign in</a></p><div class="form-message" role="status" aria-live="polite"></div>
+    </section>
+  </main>
+  <script src="js/config.js"></script><script src="js/api.js"></script><script src="js/auth.js"></script>
+</body></html>
